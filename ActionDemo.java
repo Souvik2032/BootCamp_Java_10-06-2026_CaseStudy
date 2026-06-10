@@ -23,7 +23,7 @@ public class ActionDemo {
 	}
 	
 	@Test
-	public void RadioButton() throws InterruptedException {
+	public void RadioButton(){
 		
 		WebElement ele = driver.findElement(By.xpath("//span[normalize-space()='Support & services']"));
 		Actions act = new Actions(driver);
