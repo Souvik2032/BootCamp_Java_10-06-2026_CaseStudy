@@ -17,52 +17,43 @@ public class ScrollUpandDown {
 	    }
 
 	    @Test(priority = 1)
-	    public void site1() throws InterruptedException {
+	    public void site1(){
 	        driver.navigate().to("https://www.easycalculation.com/index.php");
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,8000)");
-	        Thread.sleep(3000);
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,-4000)");
 	    }
 
 	    @Test(priority = 2)
-	    public void site2() throws InterruptedException {
+	    public void site2(){
 	        driver.navigate().to("https://www.makemytrip.com/");
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,8000)");
-	        Thread.sleep(3000);
-
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,-4000)");
 	    }
 
 	    @Test(priority = 3)
-	    public void site3() throws InterruptedException {
+	    public void site3(){
 	        driver.navigate().to("https://www.oracle.com/in/");
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,8000)");
-	        Thread.sleep(3000);
-
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,-4000)");
 	    }
 
 	    @Test(priority = 4)
-	    public void site4() throws InterruptedException {
+	    public void site4(){
 	        driver.navigate().to("https://www.skyscanner.co.in/");
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,8000)");
-	        Thread.sleep(3000);
-
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,-4000)");
 	    }
 
 	    @Test(priority = 5)
-	    public void site5() throws InterruptedException {
+	    public void site5(){
 	        driver.navigate().to("https://www.spicejet.com/");
 
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,8000)");
-	        Thread.sleep(3000);
-
 	        ((JavascriptExecutor) driver).executeScript("window.scrollBy(0,-4000)");
 	    }
 
